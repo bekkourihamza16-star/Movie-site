@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- معلومات أساسية عن الصفحة -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الأفلام - Fantastic Four</title>
+    
+    <!-- ربط ملفات CSS و JS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 1. الهيدر -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <span class="logo-text">MOVIE</span>
+                    <span class="logo-highlight">HUB</span>
+                </div>
+                
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" placeholder="ابحث عن فيلم...">
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. قسم الفيلم الرئيسي -->
+    <main class="main-content">
+        <div class="container">
+            <section class="movie-hero">
+                <!-- صورة الفيلم -->
+                <div class="movie-poster">
+                    <img src="images/fantastic-four.jpg" alt="Fantastic Four" class="poster-img">
+                    <div class="rating-badge">
+                        <i class="fas fa-star"></i>
+                        <span>7.4/10</span>
+                    </div>
+                </div>
+
+                <!-- معلومات الفيلم -->
+                <div class="movie-info">
+                    <h1 class="movie-title">Fantastic Four</h1>
+                    
+                    <div class="movie-meta">
+                        <span class="year">2025</span>
+                        <span class="genre">أكشن • مغامرة • خيال علمي</span>
+                        <span class="duration">144 دقيقة</span>
+                    </div>
+
+                    <p class="movie-description">
+                        في عالم موازٍ مختلف عن عالم Marvel الرئيسي، تنبثق عائلة Fantastic Four 
+                        لمواجهة تهديد كوني كبير يدعى Galactus. الفيلم يركز على العلاقات العائلية 
+                        والقوة التي تمنحها الوحدة.
+                    </p>
+
+                    <!-- معلومات إضافية -->
+                    <div class="additional-info">
+                        <div class="info-item">
+                            <strong>المخرج:</strong> Matt Shakman
+                        </div>
+                        <div class="info-item">
+                            <strong>البطولة:</strong> Pedro Pascal, Vanessa Kirby
+                        </div>
+                        <div class="info-item">
+                            <strong>التصنيف:</strong> PG-13
+                        </div>
+                    </div>
+
+                    <!-- أزرار التشغيل -->
+                    <div class="action-buttons">
+                        <button class="btn btn-watch">
+                            <i class="fas fa-play"></i> شاهد الآن
+                        </button>
+                        <button class="btn btn-download">
+                            <i class="fas fa-download"></i> حمل الفيلم
+                        </button>
+                        <button class="btn btn-trailer">
+                            <i class="fas fa-video"></i> شاهد الإعلان
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. أفلام مشابهة -->
+            <section class="similar-movies">
+                <h2 class="section-title">أفلام قد تعجبك</h2>
+                
+                <div class="movies-grid">
+                    <!-- فيلم 1 -->
+                    <div class="movie-card">
+                        <div class="card-image">
+                            <img src="images/movie1.jpg" alt="Thunderbolts">
+                        </div>
+                        <div class="card-content">
+                            <h3>Thunderbolts</h3>
+                            <div class="card-meta">
+                                <span>2025</span>
+                                <span>7.8/10 <i class="fas fa-star"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- فيلم 2 -->
+                    <div class="movie-card">
+                        <div class="card-image">
+                            <img src="images/movie2.jpg" alt="Gladiator II">
+                        </div>
+                        <div class="card-content">
+                            <h3>Gladiator II</h3>
+                            <div class="card-meta">
+                                <span>2024</span>
+                                <span>8.1/10 <i class="fas fa-star"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- فيلم 3 -->
+                    <div class="movie-card">
+                        <div class="card-image">
+                            <img src="images/movie3.jpg" alt="Captain America">
+                        </div>
+                        <div class="card-content">
+                            <h3>Captain America</h3>
+                            <div class="card-meta">
+                                <span>2025</span>
+                                <span>7.5/10 <i class="fas fa-star"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- فيلم 4 -->
+                    <div class="movie-card">
+                        <div class="card-image">
+                            <img src="images/movie4.jpg" alt="Wicked">
+                        </div>
+                        <div class="card-content">
+                            <h3>Wicked</h3>
+                            <div class="card-meta">
+                                <span>2024</span>
+                                <span>7.2/10 <i class="fas fa-star"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 4. الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MovieHub. جميع الحقوق محفوظة.</p>
+            <p>أفضل موقع لمشاهدة الأفلام والمسلسلات</p>
+        </div>
+    </footer>
+
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
